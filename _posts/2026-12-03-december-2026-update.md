@@ -1,12 +1,21 @@
 ---
 title: "My Tech Journal - December 2026"
 date: 2026-12-03
-tags: [security, journal, monthly-update]
+tags: [ai, security, journal, monthly-update]
 description: "Monthly collection of interesting tech talks, articles, and software from December 2026."
 ---
 
 ## My Tech Journal - December 2026 Edition
 ---
+
+### AI
+- [The Adversarial Review System Every AI Coding Agent Needs with Wes McKinney at Kenn Software](https://www.youtube.com/watch?v=SyXRrdUvkbY), 
+AIWorthUsing, Aug 26, 2026<br>
+  - [Wes McKinney](https://wesmckinney.com) is probably most well known as the creator of [Pandas](https://pandas.pydata.org/).<br>
+  - At [Kenn Software](https://kenn.io/), he's creating tools for agentic software development.<br>
+  - Wes feels that "coding without a review on **every commit** is like driving a car without a seatbelt."<br>
+  - Wes created [roborev](https://www.roborev.io/) - a tool for continuous background code review for coding agents.<br>
+  - In a live [demo](https://youtu.be/SyXRrdUvkbY?t=2038) Wes shows how to use roborev.<br>
 
 ### Security
 - [What makes quantum computers SO powerful?](https://www.youtube.com/watch?v=-UrdExQW0cs), Veritasium, Mar 20, 2023<br>
