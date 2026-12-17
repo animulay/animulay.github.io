@@ -16,6 +16,7 @@ AIWorthUsing, Aug 26, 2026<br>
   - Wes feels that "coding without a review on **every commit** is like driving a car without a seatbelt."<br>
   - Wes created [roborev](https://www.roborev.io/) - a tool for continuous background code review for coding agents.<br>
   - In a live [demo](https://youtu.be/SyXRrdUvkbY?t=2038) Wes shows how to use roborev.<br>
+  - If that sounds interesting, then you may want to take a look at his blog post: [How I use roborev](https://kenn.io/blog/how-i-use-roborev/)<br>
 
 ### Security
 - [What makes quantum computers SO powerful?](https://www.youtube.com/watch?v=-UrdExQW0cs), Veritasium, Mar 20, 2023<br>
